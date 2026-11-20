@@ -1,0 +1,1 @@
+window.GUSANIZA_TEMPLATES = ["2007 1.psd","2007 2.psd","2017 1.psd","2017 2.psd","2025 1.psd","2025 2.psd","COCHE.psd","GRIS 1.psd","GRIS 2.psd","LIC TOK 1.psd","LIC TOK 2.psd"];

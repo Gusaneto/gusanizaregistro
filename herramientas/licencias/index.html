@@ -5,77 +5,27 @@
 <title>Lisencias Gusaniza</title>
 <style>
 :root{--g:#22d477;--g2:#0f9f59;--bg:#07100c;--p:#0c1712;--p2:#102019;--line:#1d3428;--txt:#effff5;--muted:#8fa99b;--red:#ff6878}
-*{box-sizing:border-box}body{margin:0;height:100vh;overflow:hidden;background:radial-gradient(circle at 50% -10%,#15452f,#07100c 48%,#040806);color:var(--txt);font:14px system-ui,-apple-system,Segoe UI,sans-serif}.app{height:100vh;display:grid;grid-template-rows:64px 1fr 32px}.top{display:flex;align-items:center;gap:12px;padding:0 16px;border-bottom:1px solid var(--line);background:#08130eee;backdrop-filter:blur(12px)}.brand{font-size:20px;font-weight:850}.brand span{color:var(--g)}.spacer{flex:1}.btn{border:1px solid var(--line);background:#102019;color:var(--txt);padding:9px 13px;border-radius:10px;font-weight:750;cursor:pointer}.btn:hover{border-color:#31845b;background:#14291f}.btn.primary{background:var(--g);color:#032012;border-color:var(--g)}.btn:disabled{opacity:.45;cursor:not-allowed}.zoom{display:flex;gap:4px;align-items:center;padding:4px;border:1px solid var(--line);border-radius:10px;background:#0b1711}.zoom button{border:0;background:#14251d;color:#eafff1;border-radius:7px;width:32px;height:29px;cursor:pointer}.zoom b{width:48px;text-align:center;font-size:12px;color:var(--muted)}.main{min-height:0;display:grid;grid-template-columns:280px minmax(0,1fr) 300px;gap:10px;padding:10px}.panel,.center{min-height:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#09150fe8;box-shadow:0 12px 40px #0006}.panel{display:flex;flex-direction:column}.right{overflow:auto}.right #props{min-height:0}.head{padding:14px;font-weight:850;border-bottom:1px solid var(--line)}.body{padding:12px;overflow:auto}.drop{border:1px dashed #2a6548;border-radius:12px;padding:17px;text-align:center;color:var(--muted);background:#0a1911;cursor:pointer}.drop strong{display:block;color:var(--txt);margin-bottom:5px}.drop.drag{border-color:var(--g);background:#0d2519}.layers{display:flex;flex-direction:column;gap:7px;margin-top:12px}.layer{padding:10px;border:1px solid var(--line);border-radius:10px;background:#0d1b14;cursor:pointer}.layer.sel{border-color:var(--g);background:#10291d}.name{font-weight:750;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta{font-size:11px;color:var(--muted);margin-top:3px}.empty{text-align:center;color:var(--muted);padding:24px 8px;font-size:12px}.center{position:relative;background:#020504;overflow:hidden}.viewport{position:absolute;inset:0;overflow:auto;background:#020504}.stage{min-width:100%;min-height:100%;display:flex;align-items:center;justify-content:center;padding:20px}.preview{position:relative;display:block;flex:none;background:#020504;object-fit:fill}.hint{position:absolute;left:14px;bottom:14px;background:#07120de8;border:1px solid #254a36;border-radius:10px;padding:8px 10px;color:var(--muted);font-size:11px;pointer-events:none}.prop{padding:12px;border-bottom:1px solid var(--line)}label{display:block;color:var(--muted);font-size:11px;margin-bottom:6px}.ta{width:100%;min-height:110px;resize:vertical;background:#07110c;color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:10px;outline:none}.ta:focus{border-color:var(--g)}.full{width:100%}.move{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:9px}.move button,.fine button{height:34px;border:1px solid var(--line);border-radius:8px;background:#11231a;color:var(--txt);cursor:pointer}.move button:hover,.fine button:hover{border-color:var(--g)}.blank{visibility:hidden}.fine{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.info{color:var(--muted);font-size:12px;line-height:1.5}.badge{display:inline-flex;padding:4px 7px;border-radius:999px;background:#0d281b;color:#77e9aa;font-size:10px;font-weight:800}.status{display:flex;align-items:center;padding:0 14px;color:var(--muted);font-size:11px;border-top:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hidden{display:none!important}@media(max-width:1050px){
- .main{grid-template-columns:minmax(190px, .8fr) minmax(0,1.2fr)}
- .right{display:flex}
-}
-@media(max-width:720px){
- html,body{height:100%;height:100dvh;overflow:hidden}
- .app{height:100%;height:100dvh;min-height:0;grid-template-rows:auto minmax(0,1fr) 28px}
- .top{min-height:58px;height:auto;flex-wrap:wrap;gap:7px;padding:8px}
- .brand{font-size:16px}
- .spacer{flex:1 1 4px}
- .top .btn{padding:8px 10px;font-size:12px}
- .zoom{display:flex;gap:3px;padding:3px}
- .zoom button{width:29px;height:28px}
- .zoom b{width:39px}
- .main{min-height:0;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(180px,38%) minmax(0,1fr);gap:7px;padding:7px}
- .center{grid-row:1;min-height:0}
- .left{display:flex;grid-row:2;min-height:0}
- .right{display:flex;grid-row:3;min-height:220px}
- .main{overflow-y:auto;overflow-x:hidden;grid-template-rows:minmax(180px,38vh) minmax(220px,auto) minmax(220px,auto)}
- .panel,.center{border-radius:10px}
- .head{padding:10px}
- .body{padding:9px}
- .prop{padding:9px}
- .drop{padding:10px}
- .status{padding:0 9px;font-size:10px}
- .hint{left:7px;bottom:7px;font-size:10px}
-}
-@media(max-width:720px) and (orientation:landscape){
- .top{flex-wrap:nowrap;gap:6px;padding:5px 8px}
- .brand{font-size:14px}
- .top .btn{padding:7px 8px;font-size:11px}
- .zoom button{width:25px;height:25px}
- .zoom b{width:32px}
- .main{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(150px,42vh) minmax(200px,auto) minmax(200px,auto);gap:6px;padding:6px}
- .center{grid-column:1/-1;grid-row:1}
- .left{grid-column:1;grid-row:2}
- .right{grid-column:2;grid-row:2;min-height:200px}
- .main{overflow-y:auto}
-}
+*{box-sizing:border-box}body{margin:0;height:100vh;overflow:hidden;background:radial-gradient(circle at 50% -10%,#15452f,#07100c 48%,#040806);color:var(--txt);font:14px system-ui,-apple-system,Segoe UI,sans-serif}.app{height:100vh;display:grid;grid-template-rows:64px 1fr 32px}.top{display:flex;align-items:center;gap:12px;padding:0 16px;border-bottom:1px solid var(--line);background:#08130eee;backdrop-filter:blur(12px)}.brand{font-size:20px;font-weight:850}.brand span{color:var(--g)}.spacer{flex:1}.btn{border:1px solid var(--line);background:#102019;color:var(--txt);padding:9px 13px;border-radius:10px;font-weight:750;cursor:pointer}.btn:hover{border-color:#31845b;background:#14291f}.btn.primary{background:var(--g);color:#032012;border-color:var(--g)}.btn:disabled{opacity:.45;cursor:not-allowed}.zoom{display:flex;gap:4px;align-items:center;padding:4px;border:1px solid var(--line);border-radius:10px;background:#0b1711}.zoom button{border:0;background:#14251d;color:#eafff1;border-radius:7px;width:32px;height:29px;cursor:pointer}.zoom b{width:48px;text-align:center;font-size:12px;color:var(--muted)}.main{min-height:0;display:grid;grid-template-columns:280px minmax(0,1fr) 300px;gap:10px;padding:10px}.panel,.center{min-height:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#09150fe8;box-shadow:0 12px 40px #0006}.panel{display:flex;flex-direction:column}.head{padding:14px;font-weight:850;border-bottom:1px solid var(--line)}.body{padding:12px;overflow:auto}.drop{border:1px dashed #2a6548;border-radius:12px;padding:17px;text-align:center;color:var(--muted);background:#0a1911;cursor:pointer}.drop strong{display:block;color:var(--txt);margin-bottom:5px}.drop.drag{border-color:var(--g);background:#0d2519}.layers{display:flex;flex-direction:column;gap:7px;margin-top:12px}.layer{padding:10px;border:1px solid var(--line);border-radius:10px;background:#0d1b14;cursor:pointer}.layer.sel{border-color:var(--g);background:#10291d}.name{font-weight:750;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta{font-size:11px;color:var(--muted);margin-top:3px}.empty{text-align:center;color:var(--muted);padding:24px 8px;font-size:12px}.center{position:relative;background:#020504;overflow:hidden}.viewport{position:absolute;inset:0;overflow:auto;background:#020504}.stage{min-width:100%;min-height:100%;display:flex;align-items:center;justify-content:center;padding:20px}.preview{position:relative;display:block;flex:none;background:#020504;object-fit:fill}.hint{position:absolute;left:14px;bottom:14px;background:#07120de8;border:1px solid #254a36;border-radius:10px;padding:8px 10px;color:var(--muted);font-size:11px;pointer-events:none}.prop{padding:12px;border-bottom:1px solid var(--line)}label{display:block;color:var(--muted);font-size:11px;margin-bottom:6px}.ta{width:100%;min-height:110px;resize:vertical;background:#07110c;color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:10px;outline:none}.ta:focus{border-color:var(--g)}.full{width:100%}.move{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:9px}.move button,.fine button{height:34px;border:1px solid var(--line);border-radius:8px;background:#11231a;color:var(--txt);cursor:pointer}.move button:hover,.fine button:hover{border-color:var(--g)}.blank{visibility:hidden}.fine{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.info{color:var(--muted);font-size:12px;line-height:1.5}.badge{display:inline-flex;padding:4px 7px;border-radius:999px;background:#0d281b;color:#77e9aa;font-size:10px;font-weight:800}.status{display:flex;align-items:center;padding:0 14px;color:var(--muted);font-size:11px;border-top:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hidden{display:none!important}@media(max-width:1050px){.main{grid-template-columns:235px minmax(0,1fr)}.right{display:none}}@media(max-width:720px){.main{grid-template-columns:1fr}.left{display:none}.brand{font-size:16px}.top{padding:0 9px}.zoom{display:none}}
 
-/* Biblioteca integrada: únicamente UI, no modifica el motor PSD. */
-.library-overlay{position:fixed;inset:0;z-index:100;background:#020905dc;display:flex;align-items:center;justify-content:center;padding:14px;overflow:auto}
-.library-dialog{width:min(680px,100%);max-height:min(90dvh,850px);overflow:auto;background:#0b1b12;border:1px solid #306746;border-radius:18px;padding:20px;box-shadow:0 25px 80px #000b}
-.library-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.library-top h2{margin:0;font-size:21px}.library-sub{color:var(--muted);margin:10px 0 17px;line-height:1.5}
-.library-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.template{border:1px solid #2a523a;background:#10241a;border-radius:13px;padding:17px;text-align:left;color:var(--txt);cursor:pointer;min-height:106px;display:flex;flex-direction:column;gap:10px;overflow-wrap:anywhere}.template:hover,.template:focus-visible{border-color:var(--g);background:#173524}.template strong{font-size:15px}.template small{color:var(--muted)}.library-actions{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}.library-error{color:#ff9ca8;min-height:20px;margin-top:10px}
-@media(max-width:520px){.library-dialog{padding:14px}.library-grid{grid-template-columns:1fr}.template{min-height:72px;padding:12px}.library-top h2{font-size:18px}}
+.right{overflow:auto;min-width:0}.color-options{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.color-swatch{width:42px;height:42px;border:1px solid #789184;border-radius:8px;flex:none}.color-select{flex:1;min-width:120px;min-height:42px!important}.mobile-tabs{display:none}
+@media(max-width:1050px){body{height:auto;overflow:auto}.app{height:auto;min-height:100dvh;display:flex;flex-direction:column}.top{position:sticky;top:0;z-index:10;flex-wrap:wrap;padding:8px;gap:7px}.brand{flex:1}.top .spacer{display:none}.zoom{display:flex}.main{display:flex;flex-direction:column;padding:8px;gap:8px}.center{order:0;height:45dvh;min-height:160px;flex:none}.left,.right{display:flex;order:1;overflow:visible}.left .body{max-height:32dvh;overflow:auto}.right{order:2}.status{min-height:32px;white-space:normal}.ta{font-size:16px}.btn,.move button,.fine button{min-height:44px}.hint{display:none}.top .btn{padding:8px}.zoom button{height:34px}.props{overflow:visible}}
+@media(max-width:720px){.brand{flex-basis:100%}.top .zoom{margin-right:auto}.center{height:42dvh}.top .btn{font-size:12px}}
+@media(max-width:1050px) and (orientation:landscape){.top{position:relative}.center{height:65dvh}}
+
+.library{border:1px solid var(--line);border-radius:12px;padding:10px;margin-bottom:12px}.library h3{font-size:14px;margin:0 0 8px}.library-list{display:grid;gap:6px;max-height:240px;overflow:auto}.library-list button{text-align:left;overflow-wrap:anywhere}.library small{display:block;color:var(--muted);margin:8px 0}.library .full{margin-top:6px}
+.library-backdrop{position:fixed;inset:0;background:#0006;z-index:19}.library-island{position:fixed;top:76px;right:16px;width:min(360px,calc(100vw - 32px));max-height:calc(100dvh - 92px);overflow:auto;z-index:20;background:#0c1712;border:1px solid #31845b;border-radius:22px;box-shadow:0 18px 60px #000a;padding:16px}.island-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:12px}.library-island small{display:block;color:var(--muted);margin-top:10px}.library-list{max-height:50dvh}.library-list button{min-height:44px}.island-head button{padding:6px 12px}@media(max-width:720px){.library-island{top:12px;right:12px;width:calc(100vw - 24px);max-height:calc(100dvh - 24px)}}
 </style>
 </head>
 <body>
-<div class="library-overlay" id="libraryOverlay" role="dialog" aria-modal="true" aria-labelledby="libraryTitle">
- <div class="library-dialog">
-  <div class="library-top"><h2 id="libraryTitle">🐛 Biblioteca PSD · La Gusaniza</h2><button class="btn" id="libraryClose" type="button">Cerrar</button></div>
-  <p class="library-sub">Elige una plantilla guardada en el servidor. Se abrirá directamente en el editor, sin subir archivos desde tu dispositivo.</p>
-  <div class="library-grid" id="libraryGrid">
-   <button class="template" type="button" data-template="0"><strong>📄 Frente</strong><small>FRENTE.psd</small></button>
-   <button class="template" type="button" data-template="1"><strong>📄 Reverso</strong><small>reverso.psd</small></button>
-   <button class="template" type="button" data-template="2"><strong>📄 Permanente · Frente</strong><small>Sin token</small></button>
-   <button class="template" type="button" data-template="3"><strong>📄 Permanente · Reverso</strong><small>Sin token</small></button>
-  </div>
-  <div class="library-error" id="libraryError" role="status"></div>
-  <div class="library-actions"><button class="btn" type="button" id="libraryLocal">Abrir PSD desde mi dispositivo</button></div>
- </div>
-</div>
 <div class="app">
-<header class="top"><div class="brand">Lisencias <span>Gusaniza</span></div><div class="spacer"></div><div class="zoom"><button id="zout">−</button><b id="zlabel">100%</b><button id="zfit">Fit</button><button id="zin">+</button></div><button class="btn" id="libraryOpen">Biblioteca PSD</button><button class="btn" id="open">Abrir PSD</button><button class="btn primary" id="save" disabled>Guardar JPG</button><input id="file" type="file" accept=".psd,.PSD,application/octet-stream" hidden></header>
+<header class="top"><div class="brand">Lisencias <span>Gusaniza</span></div><div class="spacer"></div><div class="zoom"><button id="zout">−</button><b id="zlabel">100%</b><button id="zfit">Fit</button><button id="zin">+</button></div><button class="btn" id="libraryToggle" aria-expanded="false" aria-controls="libraryIsland">📚 Biblioteca</button><button class="btn" id="open">Abrir PSD</button><button class="btn primary" id="save" disabled>Guardar JPG</button><input id="file" type="file" accept=".psd" hidden></header><div id="libraryBackdrop" class="library-backdrop hidden"></div><section id="libraryIsland" class="library-island hidden" role="dialog" aria-label="Biblioteca de plantillas"><div class="island-head"><strong>📚 Mis plantillas</strong><button class="btn" id="libraryClose" aria-label="Cerrar biblioteca">✕</button></div><div id="libraryList" class="library-list"></div><small id="libraryStatus" role="status"></small></section>
 <main class="main">
 <section class="panel left"><div class="head">Capas editables</div><div class="body"><div class="drop" id="drop"><strong>Suelta aquí tu PSD</strong><span>o toca para buscarlo</span></div><div class="layers" id="layers"><div class="empty">Carga una plantilla para ver sus textos e imágenes.</div></div></div></section>
 <section class="center"><div class="viewport" id="viewport"><div class="stage" id="stage"><canvas id="preview" class="preview"></canvas></div></div><div class="hint">Vista previa · los cambios se aplican a las capas originales</div></section>
-<section class="panel right"><div class="head">Propiedades</div><div id="props"><div class="prop info">Selecciona una capa de texto o imagen.</div></div><div class="prop info"><span class="badge">TEXTO: ARIAL · #404048</span><br><br>La plantilla se procesa directamente en tu navegador. Los cambios no se suben a ningún servidor.</div></section>
+<section class="panel right"><div class="head">Propiedades</div><div id="props"><div class="prop info">Selecciona una capa de texto o imagen.</div></div><div class="prop info"><span class="badge">TEXTO: ARIAL / ARIAL NARROW · 7 COLORES</span><br><br>La plantilla se procesa directamente en tu navegador. Los cambios no se suben a ningún servidor.</div></section>
 </main><footer class="status" id="status">Listo · Sin plantilla cargada</footer>
 </div>
+<script src="plantillas.js"></script>
 <script src="https://unpkg.com/ag-psd@14.0.2/dist/bundle.js"></script>
 <script>
 const $=id=>document.getElementById(id);let psd=null,originalBuffer=null,selected=null,layers=[],zoom=1,loading=false,sourceName="plantilla";
@@ -85,8 +35,8 @@ function escHtml(s){return String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<'
 function walk(nodes,path=[],out=[]){(nodes||[]).forEach((l,i)=>{const p=path.concat(i);if(Array.isArray(l.children)){walk(l.children,p,out)}else if(l.text){out.push({id:p,name:l.name||'Texto',type:'text',text:l.text.text||'',blend:l.blendMode||'normal',opacity:l.opacity==null?1:l.opacity,layer:l})}else if(l.canvas||l.imageData||l.placedLayer){out.push({id:p,name:l.name||'Imagen',type:'image',blend:l.blendMode||'normal',opacity:l.opacity==null?1:l.opacity,layer:l})}});return out}
 function getLayer(id){let cur=psd;for(const n of id){if(!cur.children)return null;cur=cur.children[n]}return cur}
 function renderList(){const box=$('layers');box.innerHTML='';if(!layers.length){box.innerHTML='<div class="empty">No se detectaron capas editables.</div>';return}layers.forEach(l=>{const el=document.createElement('div');el.className='layer'+(selected&&selected.id.join('/')===l.id.join('/')?' sel':'');el.innerHTML='<div class="name">'+(l.type==='text'?'T ':'▧ ')+escHtml(l.name)+'</div><div class="meta">'+(l.type==='text'?'Texto':'Imagen')+' · '+escHtml(l.blend)+' · '+Math.round(l.opacity*100)+'%</div>';el.onclick=()=>{selected=l;renderList();renderProps()};box.appendChild(el)})}
-function renderProps(){const p=$('props');if(!selected){p.innerHTML='<div class="prop info">Selecciona una capa de texto o imagen.</div>';return}if(selected.type==='text'){p.innerHTML='<div class="prop"><label>Contenido del texto</label><textarea class="ta" id="tv"></textarea><label style="margin-top:10px">Grosor</label><select id="weight" class="ta" style="min-height:42px;height:42px;resize:none"><option value="regular">Regular</option><option value="bold">Bold</option></select><button class="btn primary full" id="apply" style="margin-top:8px">Aplicar cambio</button><div class="move"><button class="blank">.</button><button data-d="0,-5">↑</button><button class="blank">.</button><button data-d="-5,0">←</button><button data-d="0,5">↓</button><button data-d="5,0">→</button></div><div class="fine"><button data-d="-1,0">← 1 px</button><button data-d="1,0">1 px →</button></div></div><div class="prop info">Modo: '+escHtml(selected.blend)+'<br>Opacidad: '+Math.round(selected.opacity*100)+'%</div>';$('tv').value=selected.text;$('weight').value=selected.layer.__gWeight||'regular';$('weight').onchange=()=>{selected.layer.__gWeight=$('weight').value;selected.layer.__gDirty=true;status('Grosor actualizado');drawPreview()};$('apply').onclick=()=>updateText($('tv').value);p.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>moveText(...b.dataset.d.split(',').map(Number)))}else{p.innerHTML='<div class="prop"><label>Capa de imagen</label><div style="font-weight:800;margin-bottom:8px">'+escHtml(selected.name)+'</div><div class="info">Modo: '+escHtml(selected.blend)+'<br>Opacidad: '+Math.round(selected.opacity*100)+'%</div><button class="btn primary full" id="replace" style="margin-top:12px">Reemplazar imagen</button><input id="img" type="file" accept="image/png,image/jpeg,image/webp" hidden></div><div class="prop info">Se reemplazan los píxeles de esta capa conservando su posición, tamaño, opacidad, modo de fusión y máscaras compatibles.</div>';$('replace').onclick=()=>$('img').click();$('img').onchange=()=>{if($('img').files[0])replaceImage($('img').files[0])}}}
-function syncLayers(){layers=walk(psd.children);renderList();renderProps();$('save').disabled=false;status('Plantilla lista · '+layers.length+' capas editables')}
+function renderProps(){const p=$('props');if(!selected){p.innerHTML='<div class="prop info">Selecciona una capa de texto o imagen.</div>';return}if(selected.type==='text'){p.innerHTML='<div class="prop"><label>Contenido del texto</label><textarea class="ta" id="tv"></textarea><label style="margin-top:10px">Fuente</label><select id="fontFamily" class="ta" style="min-height:42px;height:42px;resize:none"><option value="Arial">Arial</option><option value="Arial Narrow">Arial Narrow</option></select><label style="margin-top:10px">Grosor</label><select id="weight" class="ta" style="min-height:42px;height:42px;resize:none"><option value="regular">Regular</option><option value="bold">Bold</option></select><label style="margin-top:10px">Color del texto</label><div class="color-options"><select id="textColor" class="ta color-select">'+[...new Set([...TEXT_COLORS,selected.layer.__gColor||TEXT_COLORS[0]])].map(c=>'<option value="'+c+'">'+c.toUpperCase()+'</option>').join('')+'</select><div id="colorSwatch" class="color-swatch" aria-label="Vista previa del color"></div></div><div class="info" style="margin-top:8px">Alineación PSD: '+({left:'Izquierda',center:'Centrada',right:'Derecha'}[paragraphAlignment(selected.layer.text)])+'</div><button class="btn primary full" id="apply" style="margin-top:8px">Aplicar cambio</button><div class="move"><button class="blank">.</button><button data-d="0,-5">↑</button><button class="blank">.</button><button data-d="-5,0">←</button><button data-d="0,5">↓</button><button data-d="5,0">→</button></div><div class="fine"><button data-d="-1,0">← 1 px</button><button data-d="1,0">1 px →</button></div></div><div class="prop info">Modo: '+escHtml(selected.blend)+'<br>Opacidad: '+Math.round(selected.opacity*100)+'%</div>';$('tv').value=selected.text;const detection=selected.layer.__gDetection;if(detection){const note=document.createElement('div');note.className='prop info';note.textContent='Estilo original PSD: '+(detection.name||'Fuente no identificada')+' · '+(detection.color?'Color detectado':'Color predeterminado')+(!detection.font?' · Fuente aproximada':'')+' · '+(detection.weight?'Grosor detectado':'Grosor predeterminado');p.appendChild(note);}$('fontFamily').value=selected.layer.__gFont||'Arial';$('fontFamily').onchange=()=>{selected.layer.__gFont=$('fontFamily').value;selected.layer.__gDirty=true;status('Fuente actualizada');drawPreview()};$('textColor').value=selected.layer.__gColor||TEXT_COLORS[0];$('colorSwatch').style.background=$('textColor').value;$('textColor').onchange=()=>{selected.layer.__gColor=$('textColor').value;$('colorSwatch').style.background=$('textColor').value;selected.layer.__gDirty=true;status('Color actualizado');drawPreview()};$('weight').value=selected.layer.__gWeight||'regular';$('weight').onchange=()=>{selected.layer.__gWeight=$('weight').value;selected.layer.__gDirty=true;status('Grosor actualizado');drawPreview()};$('apply').onclick=()=>updateText($('tv').value);p.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>moveText(...b.dataset.d.split(',').map(Number)))}else{p.innerHTML='<div class="prop"><label>Capa de imagen</label><div style="font-weight:800;margin-bottom:8px">'+escHtml(selected.name)+'</div><div class="info">Modo: '+escHtml(selected.blend)+'<br>Opacidad: '+Math.round(selected.opacity*100)+'%</div><button class="btn primary full" id="replace" style="margin-top:12px">Reemplazar imagen</button><input id="img" type="file" accept="image/png,image/jpeg,image/webp" hidden></div><div class="prop info">Se reemplazan los píxeles de esta capa conservando su posición, tamaño, opacidad, modo de fusión y máscaras compatibles.</div>';$('replace').onclick=()=>$('img').click();$('img').onchange=()=>{if($('img').files[0])replaceImage($('img').files[0])}}}
+function syncLayers(){layers=walk(psd.children);for(const item of layers){if(item.type==='text'){const l=item.layer,r=getLayerRect(l),t=l.text,tr=t.transform||[1,0,0,1,r.x,r.y];detectTextProperties(l);l.__gAnchor={...r,tx:Number(tr[4]??r.x),ty:Number(tr[5]??r.y)};}}renderList();renderProps();$('save').disabled=false;status('Plantilla lista · '+layers.length+' capas editables')}
 async function loadPSD(file){
  if(!file||loading)return;
  loading=true; selected=null; layers=[]; psd=null; originalBuffer=null; sourceName=file.name.replace(/\.psd$/i,'')||'plantilla';
@@ -132,6 +82,20 @@ function getTextStyleAt(textData, offset){
 // replacement glyph family and color so the newly created text matches the PSD.
 const TEMPLATE_TEXT_FONT='Arial';
 const TEMPLATE_TEXT_COLOR={r:0x40,g:0x40,b:0x48,a:1};
+const TEXT_COLORS=['#404048','#161a1d','#1a7b50','#0e312a','#000000','#00a72e','#a0a0a0','#9d2c32','#0a1835','#b2bdcf'];
+function detectTextProperties(l){
+ const t=l.text||{}, st=getTextStyleAt(t,0), name=String(st.font?.name||'');
+ const c=st.fillColor; let hex=null;
+ if(c && [c.r,c.g,c.b].every(v=>typeof v==='number'&&Number.isFinite(v))) hex='#'+[c.r,c.g,c.b].map(v=>Math.max(0,Math.min(255,Math.round(v))).toString(16).padStart(2,'0')).join('');
+ l.__gColor=hex||TEXT_COLORS[0];
+ l.__gFont=/narrow|condensed/i.test(name)?'Arial Narrow':'Arial';
+ l.__gWeight=st.fauxBold||/bold|black|heavy|demi/i.test(name)?'bold':'regular';
+ l.__gDetection={color:!!hex,font:/arial/i.test(name),weight:!!name||typeof st.fauxBold==='boolean',name};
+}
+function layerColor(l){const h=l&&/^#[0-9a-f]{6}$/i.test(l.__gColor)?l.__gColor:TEXT_COLORS[0];return {r:parseInt(h.slice(1,3),16),g:parseInt(h.slice(3,5),16),b:parseInt(h.slice(5,7),16),a:1};}
+function paragraphAlignment(t,offset=0){let pos=0;let style=t.paragraphStyle||{};for(const run of (t.paragraphStyleRuns||[])){const len=Number(run.length||0);if(offset<pos+len){style={...style,...run.style};break;}pos+=len;}const j=String(style.justification||'left').toLowerCase();return j.includes('center')?'center':j.includes('right')?'right':'left';}
+function textLineWidth(ctx,line,style,t,offset,l){let w=0;const tracking=Number(style.tracking||0)/1000*Number(style.fontSize||24);for(let i=0;i<line.length;i++){ctx.font=cssFont(getTextStyleAt(t,offset+i),l);w+=ctx.measureText(line[i]).width+tracking;}return Math.max(0,w-(line.length?tracking:0))*Number(style.horizontalScale??1)*narrowScale(l);}
+
 function getTextWeight(l){return l && l.__gWeight==='bold' ? '700' : '400'} // #404048
 function normalizedTextStyle(st){
  const s={...(st||{})};
@@ -140,24 +104,27 @@ function normalizedTextStyle(st){
  s.fillFlag=true;
  return s;
 }
+let narrowAvailable;
+function hasArialNarrow(){if(narrowAvailable!==undefined)return narrowAvailable;const c=document.createElement('canvas').getContext('2d');const sample='WWMM0123456789iiii';c.font='40px monospace';const a=c.measureText(sample).width;c.font='40px "Arial Narrow", monospace';narrowAvailable=Math.abs(c.measureText(sample).width-a)>0.1;return narrowAvailable;}
+function narrowScale(l){return l&&l.__gFont==='Arial Narrow'&&!hasArialNarrow()?0.8:1;}
 function cssFont(st,layer){
  const s=normalizedTextStyle(st);
  const size=Math.max(1,Number(s.fontSize||24));
  const weight=layer ? getTextWeight(layer) : (s.fauxBold?'700':'400');
  const italic=s.fauxItalic?'italic ':'normal ';
- return italic+weight+' '+size+'px Arial, sans-serif';
+ return italic+weight+' '+size+'px '+(layer&&layer.__gFont==='Arial Narrow'&&hasArialNarrow()?'"Arial Narrow", Arial, sans-serif':'Arial, sans-serif');
 }
 function drawTrackedLine(ctx,line,x,y,st){
  const baseStyle=normalizedTextStyle(st);
  const size=Math.max(1,Number(baseStyle.fontSize||24));
  const tracking=(Number(baseStyle.tracking||0)/1000)*size;
- const scaleX=Number(baseStyle.horizontalScale==null?1:baseStyle.horizontalScale);
+ const scaleX=Number(baseStyle.horizontalScale==null?1:baseStyle.horizontalScale)*narrowScale(baseStyle.__layer);
  ctx.save();ctx.scale(scaleX,1);
  let xx=x/scaleX;
  for(let i=0;i<line.length;i++){
    const ch=line[i]; const cs=normalizedTextStyle(getTextStyleAt(baseStyle.__textData||{},baseStyle.__offset+i));
    ctx.font=cssFont(cs, baseStyle.__layer);
-   const col=TEMPLATE_TEXT_COLOR;
+   const col=layerColor(baseStyle.__layer);
    ctx.fillStyle='rgba('+col.r+','+col.g+','+col.b+','+col.a+')';
    if(cs.fillFlag!==false)ctx.fillText(ch,xx,y+(Number(cs.baselineShift||0)||0));
    if(cs.strikethrough){ctx.strokeStyle=ctx.fillStyle;ctx.lineWidth=Math.max(1,size/14);ctx.beginPath();ctx.moveTo(xx,y-size*.3);ctx.lineTo(xx+ctx.measureText(ch).width,y-size*.3);ctx.stroke()}
@@ -177,21 +144,14 @@ function drawTextLayer(ctx,l){
  const text=String(t.text||'');
  const lines=text.split(/\r?\n/);
  const leading=Number(base.leading||Number(base.fontSize||24)*1.2);
- const para=t.paragraphStyle||{};
- const justification=String(para.justification||'left').toLowerCase();
- // Photoshop's text transform is anchored to the text object. Keep that matrix intact,
- // but establish the drawing origin from the original layer bounds so the replacement
- // occupies the same layer location instead of jumping to a new canvas origin.
- const bx=(t.bounds&&Number(t.bounds.left)) ?? r.x;
- const by=(t.bounds&&Number(t.bounds.top)) ?? r.y;
- const originX=tx + (bx-r.x);
- // Use the font's real ascent as the baseline offset. The previous fixed
- // fontSize offset pushed replacements slightly downward when the text was
- // recreated, especially with Arial. Aligning the actual glyph top to the
- // original layer anchor keeps the replacement in exactly the same location.
- ctx.font=cssFont(base,l);
- const measuredAscent=(ctx.measureText('Hg').actualBoundingBoxAscent||Number(base.fontSize||24)*0.8);
- const originY=ty + (by-r.y) + measuredAscent;
+ 
+ // Use the original raster bounds in document coordinates, not a mixture
+ // of Photoshop's local text bounds and document-space translation.
+ const anchor=l.__gAnchor||{...r,tx,ty};
+ const originX=anchor.x+(tx-anchor.tx);
+ ctx.font=cssFont(getTextStyleAt(t,0),l);
+ const ascent=ctx.measureText(lines[0]||'Hg').actualBoundingBoxAscent||Number(base.fontSize||24)*0.8;
+ const originY=anchor.y+(ty-anchor.ty)+ascent*sy;
  ctx.save();
  ctx.globalAlpha=l.opacity==null?1:l.opacity;
  ctx.globalCompositeOperation=mapBlend(l.blendMode);
@@ -203,10 +163,11 @@ function drawTextLayer(ctx,l){
    const style=normalizedTextStyle(getTextStyleAt(t,offset));
    ctx.font=cssFont(style);
    const tracking=(Number(style.tracking||0)/1000)*Number(style.fontSize||24);
-   const width=Array.from(line).reduce((w,ch)=>w+ctx.measureText(ch).width+tracking,0)-Math.max(0,line.length?tracking:0);
+   const width=textLineWidth(ctx,line,style,t,offset,l);
+   const justification=t.__gOriginalParagraphs?.[Math.min(li,t.__gOriginalParagraphs.length-1)]||paragraphAlignment(t,offset);
    let x=0;
-   if(justification.includes('center')) x=(r.w-width)/2;
-   else if(justification.includes('right')) x=r.w-width;
+   if(justification.includes('center')) x=(anchor.w/sx-width)/2;
+   else if(justification.includes('right')) x=anchor.w/sx-width;
    drawTrackedLine(ctx,line,x,li*leading,{...style,__textData:t,__offset:offset,__layer:l});
    offset+=line.length+1;
  });
@@ -262,7 +223,7 @@ function drawPreview(){
 function mapBlend(b){const m={'normal':'source-over','multiply':'multiply','screen':'screen','overlay':'overlay','darken':'darken','lighten':'lighten','color dodge':'color-dodge','color burn':'color-burn','hard light':'hard-light','soft light':'soft-light','difference':'difference','exclusion':'exclusion','hue':'hue','saturation':'saturation','color':'color','luminosity':'luminosity'};return m[b]||'source-over'}
 function updateText(value){
  if(!selected||selected.type!=='text')return;
- const l=selected.layer; l.text.text=String(value); selected.text=String(value);
+ const l=selected.layer; const t=l.text; if(!t.__gOriginalParagraphs){let off=0;t.__gOriginalParagraphs=String(t.text||'').split(/\r?\n/).map(line=>{let a=paragraphAlignment(t,off);off+=line.length+1;return a;});} l.text.text=String(value); selected.text=String(value);
  // Mark the real layer as changed. The renderer now omits its old bitmap and draws the new text in its place.
  l.__gDirty=true;
  status('Texto actualizado'); renderList(); renderProps(); drawPreview();
@@ -308,39 +269,32 @@ function exportJpg(){
    }catch(e){console.error(e);status('No se pudo generar el JPG');alert('No se pudo generar el JPG.\n\n'+(e.message||e));$('save').disabled=false}
  },30);
 }
-const templateFiles=[
- 'FRENTE.psd',
- 'reverso.psd',
- 'Licencia permanente Frente (sin token).psd',
- 'Licencia permanente Reverso (sin token).psd'
-];
-function showLibrary(){ $('libraryError').textContent=''; $('libraryOverlay').classList.remove('hidden'); }
-function hideLibrary(){ $('libraryOverlay').classList.add('hidden'); }
-$('libraryOpen').onclick=showLibrary;
-$('libraryClose').onclick=hideLibrary;
-$('libraryLocal').onclick=()=>{hideLibrary();$('file').click()};
-$('libraryGrid').querySelectorAll('[data-template]').forEach(button=>{
- button.onclick=async()=>{
-  if(loading)return;
-  const name=templateFiles[Number(button.dataset.template)];
-  if(!name)return;
-  $('libraryError').textContent='';
-  button.disabled=true;
-  status('Descargando plantilla del servidor…');
-  try{
-   const url='./plantillas/'+encodeURIComponent(name);
-   const response=await fetch(url,{cache:'default'});
-   if(!response.ok)throw new Error('HTTP '+response.status+' · No se encontró la plantilla en el servidor');
-   const blob=await response.blob();
-   if(!blob.size)throw new Error('El archivo del servidor está vacío');
-   const file=new File([blob],name,{type:'application/octet-stream'});
-   hideLibrary();
-   await loadPSD(file);
-  }catch(err){console.error(err);$('libraryError').textContent='No se pudo descargar: '+err.message;status('Error al descargar plantilla');}
-  finally{button.disabled=false;}
- };
-});
-$('open').onclick=()=>$('file').click();$('file').onchange=()=>{const f=$('file').files[0];if(f)loadPSD(f);$('file').value=''};$('drop').onclick=()=>$('file').click();['dragenter','dragover'].forEach(ev=>$('drop').addEventListener(ev,e=>{e.preventDefault();$('drop').classList.add('drag')}));['dragleave','drop'].forEach(ev=>$('drop').addEventListener(ev,e=>{e.preventDefault();$('drop').classList.remove('drag')}));$('drop').addEventListener('drop',e=>loadPSD(e.dataTransfer.files[0]));$('save').onclick=exportJpg;window.addEventListener('resize',drawPreview);
+$('open').onclick=()=>$('file').click();$('file').onchange=()=>{const f=$('file').files[0];$('file').value='';loadPSD(f)};$('drop').onclick=()=>$('file').click();['dragenter','dragover'].forEach(ev=>$('drop').addEventListener(ev,e=>{e.preventDefault();$('drop').classList.add('drag')}));['dragleave','drop'].forEach(ev=>$('drop').addEventListener(ev,e=>{e.preventDefault();$('drop').classList.remove('drag')}));$('drop').addEventListener('drop',e=>loadPSD(e.dataTransfer.files[0]));$('save').onclick=exportJpg;window.addEventListener('resize',drawPreview);
 function setZoom(v){zoom=Math.max(.5,Math.min(3,v));$('zlabel').textContent=Math.round(zoom*100)+'%';drawPreview()}$('zin').onclick=()=>setZoom(zoom+.1);$('zout').onclick=()=>setZoom(zoom-.1);$('zfit').onclick=()=>{setZoom(1);setTimeout(()=>{const v=$('viewport');v.scrollTop=Math.max(0,(v.scrollHeight-v.clientHeight)/2);v.scrollLeft=Math.max(0,(v.scrollWidth-v.clientWidth)/2)},0)};
+
+let libraryBusy=false;
+function toggleLibrary(open){$('libraryIsland').classList.toggle('hidden',!open);$('libraryBackdrop').classList.toggle('hidden',!open);$('libraryToggle').setAttribute('aria-expanded',String(open));if(open)$('libraryClose').focus();else $('libraryToggle').focus();}
+$('libraryToggle').onclick=()=>toggleLibrary($('libraryIsland').classList.contains('hidden'));$('libraryClose').onclick=()=>toggleLibrary(false);$('libraryBackdrop').onclick=()=>toggleLibrary(false);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('libraryIsland').classList.contains('hidden'))toggleLibrary(false);});
+function displayLibrary(entries){
+ const list=$('libraryList');list.replaceChildren();
+ $('libraryStatus').textContent=entries.length ? 'Selecciona una plantilla para abrirla.' : 'No hay PSD. Agrega archivos a plantillas y actualiza la biblioteca.';
+ for(const entry of entries){const b=document.createElement('button');b.className='btn';b.textContent='▧ '+entry.name.replace(/\.psd$/i,'');b.onclick=async()=>{
+ if(loading||libraryBusy)return;
+ if(layers.some(x=>x.layer.__gDirty)&&!confirm('¿Cambiar de plantilla? Se perderán los cambios sin guardar.'))return;
+ toggleLibrary(false); libraryBusy=true; const controls=[$('open'),$('file'),$('save'),$('libraryToggle'),...list.querySelectorAll('button')];controls.forEach(c=>c.disabled=true); $('drop').style.pointerEvents='none';
+ try{$('libraryStatus').textContent='Abriendo '+entry.name+'…';const file=await entry.get();await loadPSD(file);$('libraryStatus').textContent=psd?'Plantilla abierta: '+entry.name:'No se pudo leer la plantilla.';}
+ catch(e){$('libraryStatus').textContent='Error: '+e.message;status('Error al abrir plantilla');alert('No se pudo descargar la plantilla: '+e.message);}
+ finally{libraryBusy=false;controls.forEach(c=>c.disabled=false);$('save').disabled=!psd;$('drop').style.pointerEvents='';}
+ };list.appendChild(b);}
+}
+async function refreshPSD(){
+ if(libraryBusy)return;
+
+ let names=Array.isArray(window.GUSANIZA_TEMPLATES)?window.GUSANIZA_TEMPLATES:[];
+ try{const r=await fetch('./plantillas/',{cache:'no-store'});if(r.ok){const d=new DOMParser().parseFromString(await r.text(),'text/html');const found=[...d.querySelectorAll('a[href]')].map(a=>{try{const u=new URL(a.getAttribute('href'),r.url);const base=new URL('./plantillas/',location.href);if(u.origin!==base.origin||!u.pathname.startsWith(base.pathname))return '';return decodeURIComponent(u.pathname.slice(base.pathname.length));}catch{return '';}}).filter(n=>/\.psd$/i.test(n)&&!/[\\/]/.test(n));if(found.length||d.title.includes('Directory listing'))names=found;}}catch{}
+ names=[...new Set(names)].filter(n=>typeof n==='string'&&/\.psd$/i.test(n)&&!/[\\/]/.test(n)).sort((a,b)=>a.localeCompare(b));
+ displayLibrary(names.map(name=>({name,get:async()=>{const r=await fetch('./plantillas/'+encodeURIComponent(name));if(!r.ok)throw Error('HTTP '+r.status);return new File([await r.blob()],name);}})));
+}
+refreshPSD();
 </script>
 </body></html>
