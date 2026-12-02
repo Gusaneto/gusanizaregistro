@@ -1,0 +1,5 @@
+1. Copia tus PSD en plantillas.
+2. Ejecuta Actualizar biblioteca.bat en Windows cuando agregues o elimines PSD.
+3. Sube index.html, plantillas.js y la carpeta plantillas a GitHub o abre con Live Server en VS Code. No necesitas configurar Vercel.
+4. Pulsa Biblioteca en la barra superior. Solo muestra los PSD de la carpeta del proyecto. Al seleccionar uno, la isla se cierra. Abrir PSD manualmente sigue disponible.
+El BAT es solo para el administrador, no es necesario publicarlo. Los PSD en un sitio publico pueden descargarse por URL directa; ocultar la isla no protege los archivos.
